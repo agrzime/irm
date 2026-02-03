@@ -1,0 +1,5 @@
+{
+  "name": "MRI Protocols Guide",
+  "description": "A detailed web application for MRI protocols, designed for radiology technicians and radiologists. It provides comprehensive information on sequences, patient positioning, and clinical indications for various anatomical regions.",
+  "requestFramePermissions": []
+}
